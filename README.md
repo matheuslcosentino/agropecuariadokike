@@ -27,7 +27,7 @@ Ao rolar a página, patinhas aparecem e somem no canto da tela. Elas não aparec
 
 ## Antes de publicar
 
-1. Troque `https://SEU-DOMINIO.com.br` pelo domínio real em `index.html`, `robots.txt` e `sitemap.xml`. No `index.html`, descomente também as linhas `canonical` e `og:url`. Sem um domínio real, o WhatsApp não mostra a imagem de prévia (`assets/img/og-image.jpg`).
+1. Domínio atual: `https://agropecuariadokike.vercel.app`. Se mudar, troque em `index.html` (meta tags e JSON-LD), `robots.txt` e `sitemap.xml`. A imagem de prévia do WhatsApp (`assets/img/og-image.jpg`) usa esse endereço.
 2. Os horários vêm do post de horário de **verão** (seg. a sáb. 8h–18h30, dom. 8h–12h, sem fechar para o almoço). Confira com a loja quando mudar para o horário de inverno e ajuste `hours` no `config.js`.
 3. Atualize a nota do Google em `rating` de tempos em tempos.
 
